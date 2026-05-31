@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake Chat Generator</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>💬 Fake Chat Generator</h1>
+
+  <div class="input-box">
+
+    <select id="sender">
+      <option value="me">Me</option>
+      <option value="other">Other</option>
+    </select>
+
+    <input type="text" id="messageInput"
+    placeholder="Type a message">
+
+    <button onclick="sendMessage()">
+      Send
+    </button>
+
+  </div>
+
+  <div class="chat-box" id="chatBox"></div>
+
+  <button class="clear-btn"
+  onclick="clearChat()">
+    Clear Chat
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
